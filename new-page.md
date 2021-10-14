@@ -1,9 +1,9 @@
-<h1 style="text-align: center;">
-   <img src="images/usb-update/usb-icon2.png" alt="logo" width="50px" height="auto" style="
+<h2 style="text-align: center;">
+   <img src="images/usb-update/usb-icon2.png" alt="logo" width="25px" height="auto" style="
     margin: 0 auto;
     float: initial;
     display: inherit;">Create Content/Software Update USB
-</h1>
+</h2>
 
 
 [[images/usb-update/usb-icon2.png]] Content/Software Update USB
