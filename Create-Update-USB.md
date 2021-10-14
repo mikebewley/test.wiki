@@ -1,8 +1,8 @@
 <h2 style="text-align: center;">
-   <img src="images/usb-update/usb-icon1.png" alt="logo" width="25px" height="auto" style="
+   <img src="images/usb-update/usb-icon2.png" alt="logo" width="50px" height="auto" style="
     margin: 0 auto;
     float: initial;
-    display: inherit;">Create Content/Software Update USB
+    display: inherit;"> Create Content/Software Update USB
 </h2>
 
 
