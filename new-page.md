@@ -1,6 +1,7 @@
-[[images/usb-update/usb-icon1.png]] Content/Software Update USB
+<h1 style="text-align: center;">
+[[images/usb-update/usb-icon2.png]] Content/Software Update USB
 
-<img src="/images/usb-update/usb-icon2.png" align="left" width="100px"/>
+<img src="images/usb-update/usb-icon2.png" align="left" width="100px"/>
 <br><h1>some text floating around the image</h1>
 
 
