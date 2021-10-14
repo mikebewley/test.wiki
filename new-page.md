@@ -1,3 +1,10 @@
+<h1 style="text-align: center;">
+   <img src="images/usb-update/usb-icon2.png" alt="logo" width="50px" height="auto" style="
+    margin: 0 auto;
+    float: initial;
+    display: inherit;">Create Content/Software Update USB
+</h1>
+
 
 [[images/usb-update/usb-icon2.png]] Content/Software Update USB
 
@@ -16,9 +23,3 @@ A "newline". This text doesn't float anymore, is left-aligned.
     display: inherit;">Create Content/Software Update USB
 </h1>
 
-<h1 style="text-align: center;">
-   <img src="images/usb-update/usb-icon2.png" alt="logo" width="50px" height="auto" style="
-    margin: 0 auto;
-    float: initial;
-    display: inherit;">Create Content/Software Update USB
-</h1>
