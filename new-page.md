@@ -1,4 +1,4 @@
-![this is the alt text](../images/usb-update/usb-icon1.png) Content/Software Update USB
+[[images/usb-update/usb-icon1.png]] Content/Software Update USB
 
 <img src="/images/usb-update/usb-icon2.png" align="left" width="100px"/>
 <br><h1>some text floating around the image</h1>
