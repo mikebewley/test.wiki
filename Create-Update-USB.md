@@ -5,7 +5,7 @@
     display: inherit;"> TV2 Update USB
 </h3>
 <details>
-  <summary>Click to expand!</summary>
+  <summary>Click to view TV2 config.</summary>
  
 [[images/usb-update/usb-icon1.png]]
 </details>
