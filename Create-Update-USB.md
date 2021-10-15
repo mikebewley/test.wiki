@@ -19,27 +19,28 @@ Content list details
 
 #
 **2. Update the content and/or software on the TV2 Player**
-Boot the TV2 Player with a USB devMode flag. The USB should have enough capacity to hold the update.
 
-1. [SSH](#How-to-connect-via-SSH) into the TV2 Player.  The password is *display*
+1. Add a devMode flag to the USB that will be used to create the update. Insert the USB *before* booting the TV2 Player.
+
+2. [SSH](#How-to-connect-via-SSH) into the TV2 Player.  The password is *display*
 
 ```terminal
 $ ssh root@tv2_ip_address
 ```
 
-2. To access the scripts directory enter:
+3. To access the scripts directory enter:
 
 ```terminal
 $ cdscripts
 ```
 
-3. For **content** update enter: 
+4. For **content** update enter: 
 
 ```terminal
 $ ./contentUpdate.sh content_update_url once blast
 ```
 
-4. For **software** update enter: 
+5. For **software** update enter: 
 
 ```terminal
 $ ./softwareUpdate.sh software_update_url once blast
