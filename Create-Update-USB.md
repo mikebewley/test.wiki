@@ -4,7 +4,11 @@
     float: initial;
     display: inherit;"> TV2 Update USB
 </h3>
-
+<details>
+  <summary>Click to expand!</summary>
+ 
+[[images/usb-update/usb-icon1.png]]
+</details>
 
 
 
