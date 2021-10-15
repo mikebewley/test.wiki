@@ -83,32 +83,59 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 **Configuration size** indicates the amount of storage necessary for the backup.
 2. Click the **Save Configuration to USB** button to begin. The UI will then display the progress of the backup and once completed the system will unmount the USB and a notification will announce "**Successfully backed up to USB**".
 3. On the backup USB, **remove the devMode flag** and reconfigure the directory structure as follows:
-    1. **Move** all files in the **/sreContent/hbt* directory up one level to **/sreContent** and remove the now empty **/sreContent/hbt* directory (make sure to keep the existing **/sreContent/contentupdate.json** file in place).
+    1. **Move** all files in the **/sreContent/hbt** directory up one level to **/sreContent** and remove the now empty **/sreContent/hbt** directory (make sure to keep the existing **/sreContent/contentupdate.json** file in place).
     2. Rename the **/sreConfig/hbt** directory to **/sreConfig/**arana-31**
     3. Make a new directory /sreConfig/**arana-3**
     4. **Copy** the contents of **/sreConfig/arana-31** to **/sreConfig/arana-3** AND **/sreConfig**. The config files should now be in 3 different directories.
+<table>
+<tbody>
+<tr>
+<td>USB Before</td>
+<td>USB After</td>
+</tr>
+<tr>
+<td>
 
-Before
 ```ascii
 USB
-|
-|--- sreContent
-|    |--- contentupdate.json
-|    |--- hbt
-|         |--- *content.files
-|
-|--- sreSoftware
+├── devMode
+├── sreContent/
+│   └── arana-31/
+│       ├── sre_content_update.json
+│       └── hbt/
+│           └── content.files
+├── sreConfigurations/
+│   └── arana-31/
+│       └── configuration.files
+├── sreSoftare/
+│   └── software.files
+└── sreExecute/
+    └── execute.files
+  ```
+</td>
+<td>
+
+```ascii
+USB
+├── sreContent/
+│   ├── sre_content_update.json
+│   └── hbt/
+│       └── content.files
+├── sreConfigurations/
+│   ├── configuration.files
+│   ├── ARANA-3/
+│   │   └── configuraton.files
+│   └── ARANA-31/
+│       └── configuration.files
+├── sreSoftare/
+│   └── software.files
+└── sreExecute/
+    └── execute.files
 ```
-Before                                | After
---------------------------------------|--------------------------------------
-USB<br>
-\|<br>
-\|--- sreContent<br>
-\|    \|--- contentupdate.json<br>
-\|    \|--- hbd<br>
-\|         \|--- *content.files<br>
-\|<br>
-\|--- sreSoftware<br>
+</td>
+</tr>
+</tbody>
+</table>
 ---
 <h3 style="text-align: center;">
    <img src="images/usb-update/usb-icon2.png" alt="USB" width="25px" height="auto" style="
