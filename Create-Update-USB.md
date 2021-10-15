@@ -22,29 +22,13 @@ Content list details
 
 1. Add a devMode flag to the USB that will be used to create the update. Insert the USB *before* booting the TV2 Player.
 
-2. [SSH](#How-to-connect-via-SSH) into the TV2 Player.  The password is *display*
+2. SSH into the TV2 Player.  The password is *display*. `$ ssh root@tv2_ip_address`
 
-```terminal
-$ ssh root@tv2_ip_address
-```
+3. To access the scripts directory enter: `$ cdscripts`
 
-3. To access the scripts directory enter:
+4. For **content** update enter: `$ ./contentUpdate.sh content_update_url once blast`
 
-```terminal
-$ cdscripts
-```
-
-4. For **content** update enter: 
-
-```terminal
-$ ./contentUpdate.sh content_update_url once blast
-```
-
-5. For **software** update enter: 
-
-```terminal
-$ ./softwareUpdate.sh software_update_url once blast
-```
+5. For **software** update enter: `$ ./softwareUpdate.sh software_update_url once blast`
 
 The URLs for content and software updates can be found in SRE Admin.
 * URLs for **content** updates: **[SRE Admin> Content> Lists](https://admin.retail.me.sony.com/#content/lists)** 
@@ -85,13 +69,13 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 2. Click the **Save Configuration to USB** button to begin. The UI will then display the progress of the backup and once completed the system will unmount the USB and a notification will announce "**Successfully backed up to USB**".
 
 3. On the backup USB, **remove the devMode flag** and reconfigure the **sreContent** and **sreConfigurations** directories as follows:
-    1. **Move** all contents in the `/sreContent/**arana-31/**` directory up one level to `**/sreContent/**` and remove the now empty `/sreContent/**arana-31**` directory .
-    2. Rename the `/sreConfigurations/**arana-31**` directory to `/sreConfig/**ARANA-31**`
-    3. Make a new directory `/sreConfig/**ARANA-3**`
-    4. **Copy** the contents of `/sreConfigurations/**ARANA-31**` to `/sreConfigurations/**ARANA-3**` AND **/sreConfig/**. The config files should now be in 3 different directories.
-    */sreConfigurations/ARANA-3/
-    */sreConfigurations/ARANA-31/
-    */sreConfigurations/
+    1. **Move** all contents in the `/sreContent/arana-31/` directory up one level to `/sreContent/` and remove the now empty `/sreContent/arana-31` directory .
+    2. Rename the `/sreConfigurations/arana-31` directory to `/sreConfigurations/ARANA-31`
+    3. Make a new directory `/sreConfigurations/ARANA-3`
+    4. **Copy** the contents of `/sreConfigurations/ARANA-31` to `/sreConfigurations/ARANA-3` AND `/sreConfigurations/`. A copy of the configuration files should now be in the following directories:
+        * `/sreConfigurations/ARANA-3/`
+        * `/sreConfigurations/ARANA-31/`
+        * `/sreConfigurations/`
 <table>
 <tbody>
 <tr>
@@ -141,6 +125,13 @@ USB
 </tr>
 </tbody>
 </table>
+
+**5. Archive TV2 SSD and Update USB in Jango**
+**To archive a USB** - Create a new folder in the *TV2 USB Updates* folder located in Jango.  Name the new folder the same as the content version on the USB (i.e. 2021.10.10-US_TV2). Copy the contents of the USB to the newly created folder.
+
+**To archive a SSD** - 
+
+ 
 ---
 <h3 style="text-align: center;">
    <img src="images/usb-update/usb-icon2.png" alt="USB" width="25px" height="auto" style="
