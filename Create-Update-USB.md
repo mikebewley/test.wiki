@@ -59,7 +59,7 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 
 **Playlists page** - Verify that the **TV2 Playlist** and the **Loop Playlist** match the content list in SRE Admin.  To reorder a Playlist, drag and drop the content images into position. To remove content from a Playlist, click the "X" next to the content image.
 
-**System Status** - Verify the content and software versions are correct.
+**System Status** - Verify the content and software versions.
 
 **Device Configuration** 
 * **Display Name** - use the current *fiscal* year (e.g. TV2_PLAYER_FY22)
