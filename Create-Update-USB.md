@@ -53,7 +53,7 @@ Once an update has completed the TV2 Player will reboot.
 Note: Logging out of the SSH connection during an update will not affect the update process. 
 
 #
-**3. Verify and update the configuration settings**
+**3. Verify and update the Config App settings**
 
 Log into the Config App by entering the IP address of the TV2 Player in your browser's address bar.  
 
@@ -66,7 +66,7 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 * **Store ID** - NA
 * **Business Unit** - SNA
 <details>
-  <summary>Click to view TV2 configiguration</summary>
+  <summary>Click to view TV2 configuration</summary>
  
 [[images/usb-update/device-configuration-tv2.png]]
 </details>
