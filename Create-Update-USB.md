@@ -84,11 +84,14 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 
 2. Click the **Save Configuration to USB** button to begin. The UI will then display the progress of the backup and once completed the system will unmount the USB and a notification will announce "**Successfully backed up to USB**".
 
-3. On the backup USB, **remove the devMode flag** and reconfigure the directory structure as follows:
-    1. **Move** all files in the **/sreContent/hbt** directory up one level to **/sreContent** and remove the now empty **/sreContent/hbt** directory (make sure to keep the existing **/sreContent/contentupdate.json** file in place).
-    2. Rename the **/sreConfig/hbt** directory to **/sreConfig/**arana-31**
-    3. Make a new directory /sreConfig/**arana-3**
-    4. **Copy** the contents of **/sreConfig/arana-31** to **/sreConfig/arana-3** AND **/sreConfig**. The config files should now be in 3 different directories.
+3. On the backup USB, **remove the devMode flag** and reconfigure the **sreContent** and **sreConfigurations** directories as follows:
+    1. **Move** all contents in the `/sreContent/**arana-31/**` directory up one level to `**/sreContent/**` and remove the now empty `/sreContent/**arana-31**` directory .
+    2. Rename the `/sreConfigurations/**arana-31**` directory to `/sreConfig/**ARANA-31**`
+    3. Make a new directory `/sreConfig/**ARANA-3**`
+    4. **Copy** the contents of `/sreConfigurations/**ARANA-31**` to `/sreConfigurations/**ARANA-3**` AND **/sreConfig/**. The config files should now be in 3 different directories.
+    */sreConfigurations/ARANA-3/
+    */sreConfigurations/ARANA-31/
+    */sreConfigurations/
 <table>
 <tbody>
 <tr>
