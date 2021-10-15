@@ -57,28 +57,33 @@ Note: Logging out of the SSH connection during an update will not affect the upd
 
 Log into the Config App by entering the IP address of the TV2 Player in your browser's address bar.  
 
-**System Status page** - Verify the content and software versions.
+* **System Status page** - Verify the content and software versions.
 
-**Device Configuration page** 
-* **Display Name** - use the current *fiscal* year (e.g. TV2_PLAYER_FY22).
-* **Store ID** - NA
-* **Business Unit** - SNA
+* **Device Configuration page** 
+   * **Display Name** - use the current *fiscal* year (e.g. TV2_PLAYER_FY22).
+   * **Store ID** - NA
+   * **Business Unit** - SNA
 <details>
-  <summary>Click to view TV2 configuration</summary>
+  <summary>   Click to view TV2 device configuration</summary>
  
 [[images/usb-update/device-configuration-tv2.png]]
 </details>
 
-**Product Configuration page**
+* **Product Configuration page**
 
-**Content page**
+* **Content page** - Verify all content has been downloaded.
 
-**Playlists page** - Verify that the **TV2 Playlist** and the **Loop Playlist** match the content list in SRE Admin.  To reorder a Playlist, drag and drop the content images into position. To remove content from a Playlist, click the "X" next to the content image.
+* **Playlists page** - Verify that the **TV2 Playlist** and the **Loop Playlist** match the content list in SRE Admin.  To reorder a Playlist, drag and drop the content images into position. To remove content from a Playlist, click the "X" next to the content image.
+
+#
+**4. Create TV2 Backup USB**
 
 ---
 <h3 style="text-align: center;">
    <img src="images/usb-update/usb-icon2.png" alt="USB" width="25px" height="auto" style="
     margin: 0 auto;
     float: initial;
-    display: inherit;"> TV2 Update USB
+    display: inherit;">SRV DBV/SBV Update USB
 </h3>
+
+Device: ARANA-31/HBT-31 or ARANA-3/HBT-30
