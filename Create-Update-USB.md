@@ -10,5 +10,88 @@
 [[images/usb-update/usb-icon1.png]]
 </details>
 
+Device: ARANA-31/HBT-31
+
+Role: ARANA_PLAYER
+
+***
+
+
+#### Create the demos and content list in SRE Admin ####
+
+Content list details
+
+- Layout: **7	**
+
+- Categories: **tv2-player, tv2-player-loop**
+
+- List ID naming scheme: **YYYY.MM.DD-US_TV2**
+
+  
+
+------
+
+#### Update the content and/or software on the TV2 Player
+
+1. [SSH](#How-to-connect-via-SSH) into the TV2 Player.  The password is *display*
+
+```
+$ ssh root@tv2_ip_address
+```
+
+2. To access the scripts directory enter:
+
+```console
+$ cdscripts
+```
+
+3. For **content** update enter: 
+
+```console
+$ ./contentUpdate.sh content_update_url once blast
+```
+
+4. For **software** update enter: 
+
+```console
+$ ./softwareUpdate.sh software_update_url once blast
+```
+
+The URLs for content and software updates can be found in SRE Admin.
+
+- URLs for **content** updates: **[SRE Admin> Content> Lists](https://admin.retail.me.sony.com/#content/lists)** 
+- URLs for **software** updates: **[SRE Admin> Software> Updates](https://admin.retail.me.sony.com/#software/updates)**
+
+Once an update has completed the TV2 Player will reboot.
+
+Note: Logging out of the SSH connection during an update will not affect the update process. 
+
+
+
+------
+
+#### **Verify and update the configuration settings**
+
+Log into the Config App by entering the IP address of the TV2 Player in your browser's address bar.  
+
+In the upper left corner
+
+**Playlists page** - Verify that the **TV2 Playlist** and the **Loop Playlist** match the content list in SRE Admin.  To reorder a Playlist, drag and drop the content images into position. To remove content, click the "X" next to the content image.
+
+
+
+
+
+**System Status** - Verify the content and software versions are correct.
+
+
+
+**Device Configuration** 
+
+* **Display Name** - use the current year, e.g. *TV2_PLAYER_FY22*
+* **Store ID** - NA
+* **Business Unit** - SNA
+
+![device-config-tv2](/../device-config-tv2.png)
 
 
