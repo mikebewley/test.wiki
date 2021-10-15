@@ -10,7 +10,7 @@ Device: ARANA-31/HBT-31
 Role: ARANA_PLAYER
 
 #
-**1. Create the demos and content list in SRE Admin**
+**1. Create the TV2 demos and content list in SRE Admin**
 
 Content list details
 * Layout: **7**
@@ -19,6 +19,7 @@ Content list details
 
 #
 **2. Update the content and/or software on the TV2 Player**
+Boot the TV2 Player with a USB devMode flag. The USB should have enough capacity to hold the update.
 
 1. [SSH](#How-to-connect-via-SSH) into the TV2 Player.  The password is *display*
 
