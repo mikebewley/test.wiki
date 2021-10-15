@@ -128,6 +128,7 @@ USB
 
 #
 **5. Archive TV2 SSD and Update USB in Jango**
+
 **To archive a USB** - Create a new folder in the *TV2 USB Updates* folder located in Jango.  Name the new folder the same as the content version on the USB (i.e. 2021.10.10-US_TV2). Copy the contents of the USB to the newly created folder.
 
 **To archive a SSD** - 
