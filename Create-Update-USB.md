@@ -69,4 +69,5 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
   <summary>Click to view TV2 configiguration</summary>
  
 [[images/usb-update/device-configuration-tv2.png]]
+[[images/usb-update/usb-icon1.png]]
 </details>
