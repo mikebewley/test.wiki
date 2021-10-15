@@ -55,7 +55,7 @@ Once an update has completed the TV2 Player will reboot.
 Note: Logging out of the SSH connection during an update will not affect the update process. 
 
 #
-**3. Verify and update the Config App settings**
+**3. Verify and update the TV2 Config App settings**
 
 Log into the Config App by entering the IP address of the TV2 Player in your browser's address bar.  
 
@@ -79,7 +79,15 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
 
 #
 **4. Create TV2 Backup USB**
-
+1. While logged into the TV2 Player Config App, navigate to the Device Status page and scroll to the bottom where you will find the USB Storage details.
+**Configuration size** indicates the amount of storage necessary for the backup.
+2. Click the **Save Configuration to USB** button to begin. The UI will then display the progress of the backup and once completed the system will unmount the USB and a notification will announce "**Successfully backed up to USB**".
+3. On the backup USB, **remove the devMode flag** and reconfigure the directory structure as follows:
+    1. **Move** all files in the **/sreContent/hbt* directory up one level to **/sreContent** and remove the now empty **/sreContent/hbt* directory (make sure to keep the existing **/sreContent/contentupdate.json** file in place).
+    2. Rename the **/sreConfig/hbt** directory to **/sreConfig/**arana-31**
+    3. Make a new directory /sreConfig/**arana-3**
+    4. **Copy** the contents of **/sreConfig/arana-31** to **/sreConfig/arana-3** AND **/sreConfig**. The config files should now be in 3 different directories.
+    
 ---
 <h3 style="text-align: center;">
    <img src="images/usb-update/usb-icon2.png" alt="USB" width="25px" height="auto" style="
