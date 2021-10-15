@@ -87,7 +87,28 @@ Log into the Config App by entering the IP address of the TV2 Player in your bro
     2. Rename the **/sreConfig/hbt** directory to **/sreConfig/**arana-31**
     3. Make a new directory /sreConfig/**arana-3**
     4. **Copy** the contents of **/sreConfig/arana-31** to **/sreConfig/arana-3** AND **/sreConfig**. The config files should now be in 3 different directories.
-    
+
+Before
+```ascii
+USB
+|
+|--- sreContent
+|    |--- contentupdate.json
+|    |--- hbt
+|         |--- *content.files
+|
+|--- sreSoftware
+```
+Before                                | After
+--------------------------------------|--------------------------------------
+USB<br>
+\|<br>
+\|--- sreContent<br>
+\|    \|--- contentupdate.json<br>
+\|    \|--- hbd<br>
+\|         \|--- *content.files<br>
+\|<br>
+\|--- sreSoftware<br>
 ---
 <h3 style="text-align: center;">
    <img src="images/usb-update/usb-icon2.png" alt="USB" width="25px" height="auto" style="
